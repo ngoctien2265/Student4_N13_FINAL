@@ -1,0 +1,40 @@
+FINAL verification: tests executed in two batches. Full discovery was interrupted by the execution environment before test_restart_budget_actual completed; remaining tests were rerun separately.
+
+Batch 1: completed results
+test_concurrency (test_demo_control.ControlTests.test_concurrency) ... ok
+test_controls_disabled_by_default (test_demo_control.ControlTests.test_controls_disabled_by_default) ... ok
+test_crash_real_recovery (test_demo_control.ControlTests.test_crash_real_recovery) ... ok
+test_errors (test_demo_control.ControlTests.test_errors) ... ok
+test_normal_and_stop (test_demo_control.ControlTests.test_normal_and_stop) ... ok
+test_remote_rejected (test_demo_control.ControlTests.test_remote_rejected) ... ok
+test_slow (test_demo_control.ControlTests.test_slow) ... ok
+test_timeout_real_no_restart (test_demo_control.ControlTests.test_timeout_real_no_restart) ... ok
+test_failed_isolation_not_reported_as_success (test_isolation.IsolationTests.test_failed_isolation_not_reported_as_success) ... ok
+test_isolation_blocks_requests_and_resumes (test_isolation.IsolationTests.test_isolation_blocks_requests_and_resumes) ... ok
+test_not_ready_remains_isolated (test_isolation.IsolationTests.test_not_ready_remains_isolated) ... ok
+test_alive_timeout_no_restart (test_monitor.LiveTests.test_alive_timeout_no_restart) ... ok
+test_crash_repair_verify (test_monitor.LiveTests.test_crash_repair_verify) ... ok
+test_failed_launch (test_monitor.LiveTests.test_failed_launch) ... ok
+test_real_metrics (test_monitor.LiveTests.test_real_metrics) ... ok
+
+Batch 2: remaining tests
+test_restart_budget_actual (test_monitor.LiveTests.test_restart_budget_actual) ... ok
+test_aggregation (test_monitor.UnitTests.test_aggregation) ... ok
+test_all_missing (test_monitor.UnitTests.test_all_missing) ... ok
+test_counter_reset (test_monitor.UnitTests.test_counter_reset) ... ok
+test_external_restart_config (test_monitor.UnitTests.test_external_restart_config) ... ok
+test_failure_threshold (test_monitor.UnitTests.test_failure_threshold) ... ok
+test_multiple_unavailable (test_monitor.UnitTests.test_multiple_unavailable) ... ok
+test_no_requests (test_monitor.UnitTests.test_no_requests) ... ok
+test_readiness (test_monitor.UnitTests.test_readiness) ... ok
+test_reference (test_monitor.UnitTests.test_reference) ... ok
+test_restart_policy (test_monitor.UnitTests.test_restart_policy) ... ok
+test_transient_timeout (test_monitor.UnitTests.test_transient_timeout) ... ok
+test_validation (test_monitor.UnitTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.413s
+
+OK
+
+Total distinct completed tests: 28; all completed tests passed.

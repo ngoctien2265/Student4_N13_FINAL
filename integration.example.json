@@ -1,0 +1,12 @@
+{
+  "zone": "track-c",
+  "nodes": [
+    {
+      "id": "external-node",
+      "url": "http://127.0.0.1:8001",
+      "launch": false,
+      "auto_restart": false,
+      "auto_isolate": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "zone": "demo-zone",
+  "nodes": [
+    {
+      "id": "node-A",
+      "url": "http://127.0.0.1:18101",
+      "command": [
+        "{python}",
+        "demo_node.py",
+        "--port",
+        "18101",
+        "--ready-delay",
+        "1.5",
+        "--demo-control"
+      ],
+      "launch": true,
+      "auto_restart": true,
+      "demo_fault": false,
+      "auto_isolate": true,
+      "isolate_path": "/control/isolate",
+      "resume_path": "/control/resume"
+    },
+    {
+      "id": "node-B",
+      "url": "http://127.0.0.1:18102",
+      "command": [
+        "{python}",
+        "demo_node.py",
+        "--port",
+        "18102",
+        "--ready-delay",
+        "1.5",
+        "--demo-control"
+      ],
+      "launch": true,
+      "auto_restart": true,
+      "demo_fault": true,
+      "auto_isolate": true,
+      "isolate_path": "/control/isolate",
+      "resume_path": "/control/resume"
+    },
+    {
+      "id": "node-C",
+      "url": "http://127.0.0.1:18103",
+      "command": [
+        "{python}",
+        "demo_node.py",
+        "--port",
+        "18103",
+        "--ready-delay",
+        "1.5",
+        "--demo-control"
+      ],
+      "launch": true,
+      "auto_restart": true,
+      "demo_fault": false,
+      "auto_isolate": true,
+      "isolate_path": "/control/isolate",
+      "resume_path": "/control/resume"
+    }
+  ]
+}
